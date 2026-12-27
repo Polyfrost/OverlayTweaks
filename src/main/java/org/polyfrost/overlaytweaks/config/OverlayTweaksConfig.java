@@ -12,8 +12,8 @@ public class OverlayTweaksConfig extends Config {
     }
 
     @Slider(
-        title = "Water Fog Density (%)",
-        description = "Changes the fog density in water to improve visibility.",
+        title = "overlaytweaks.config.water_density",
+        description = "overlaytweaks.config.water_density.description",
         min = 0, max = 100
     )
     public int waterDensity = 100;
@@ -21,15 +21,15 @@ public class OverlayTweaksConfig extends Config {
     // Miscellaneous
 
     @Slider(
-        title = "Pumpkin Overlay Opacity (%)",
-        description = "Change the opacity of the pumpkin overlay.",
+        title = "overlaytweaks.config.pumpkin_overlay_opacity",
+        description = "overlaytweaks.config.pumpkin_overlay_opacity.description",
         min = 0, max = 100
     )
     public int pumpkinOverlayOpacity = 100;
 
     @Switch(
-        title = "Render Hand While Zoomed",
-        description = "Keep your hand on screen when you zoom in."
+        title = "overlaytweaks.config.render_hand_when_zoomed",
+        description = "overlaytweaks.config.render_hand_when_zoomed.description"
     )
     public boolean renderHandWhenZoomed;
 
@@ -40,29 +40,28 @@ public class OverlayTweaksConfig extends Config {
 
 
     @Switch(
-        title = "Remove Water Overlay",
-        description = "Remove the water texture overlay when underwater."
+        title = "overlaytweaks.config.remove_water_overlay",
+        description = "overlaytweaks.config.remove_water_overlay.description"
     )
     public boolean removeWaterOverlay;
 
     @Slider(
-        title = "Fire Overlay Height",
-        description = "Change the height of the fire overlay.",
+        title = "overlaytweaks.config.fire_overlay_height",
+        description = "overlaytweaks.config.fire_overlay_height.description",
         min = -0.5F, max = 1.5F
     )
     public float fireOverlayHeight;
 
     @Slider(
-        title = "Fire Overlay Opacity (%)",
-        description = "Change the opacity of the fire overlay.",
+        title = "overlaytweaks.config.fire_overlay_opacity",
+        description = "overlaytweaks.config.fire_overlay_opacity.description",
         min = 0, max = 100
     )
     public int fireOverlayOpacity = 100;
 
     @Switch(
-        title = "Hide Fire Overlay with Fire Resistance",
-        description = "Hide the fire overlay when you have fire resistance active.\n" +
-            "The overlay will blink 5 seconds before your fire resistance is about to run out."
+        title = "overlaytweaks.config.hide_fire_overlay_with_fire_resistance",
+        description = "overlaytweaks.config.hide_fire_overlay_with_fire_resistance.description"
     )
     public boolean hideFireOverlayWithFireResistance;
 
@@ -75,28 +74,28 @@ public class OverlayTweaksConfig extends Config {
     // public float elderGuardianOpacity = 100F;
     // public float elderGuardianScale = 1F;
     @Switch(
-        title = "Custom Vignette Darkness",
-        description = "Customize the darkness of the vignette effect."
+        title = "overlaytweaks.config.custom_vignette_darkness",
+        description = "overlaytweaks.config.custom_vignette_darkness.description"
     )
     public boolean customVignetteDarkness = false;
 
     @Slider(
-        title = "Vignette Darkness (%)",
-        description = "Change the darkness of the vignette effect.",
+        title = "overlaytweaks.config.custom_vignette_darkness_value",
+        description = "overlaytweaks.config.custom_vignette_darkness_value.description",
         min = 0, max = 100
     )
     public int customVignetteDarknessValue = 0;
 
     @Slider(
-        title = "Suffocation Overlay Brightness (%)",
-        description = "Change the brightness of the suffocation overlay.",
+        title = "overlaytweaks.config.suffocation_overlay_brightness",
+        description = "overlaytweaks.config.suffocation_overlay_brightness.description",
         min = 0, max = 100
     )
     public int suffocationOverlayBrightness = 100;
 
     @Slider(
-        title = "Nether Portal Opacity (%)",
-        description = "Change the opacity of the nether portal overlay.",
+        title = "overlaytweaks.config.nether_portal_opacity",
+        description = "overlaytweaks.config.nether_portal_opacity.description",
         min = 0, max = 100
     )
     public int netherPortalOpacity = 100;
